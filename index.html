@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>綿の揺籠 | 公式サイト</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 固定ヘッダー -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="header-logo">
+        <a href="index.html" title="綿の揺籠 トップ">
+          <img src="images/logo.svg" alt="綿の揺籠 ロゴ">
+        </a>
+      </div>
+      <nav class="header-nav">
+        <ul class="header-nav-list">
+          <li><a href="index.html">TOP</a></li>
+          <li><a href="about.html">はじめての方へ</a></li>
+          <li><a href="children.html">おかあさんの子へ</a></li>
+          <li><a href="interview.html">信者インタビュー</a></li>
+          <li><a href="qa.html">Q&amp;A</a></li>
+        </ul>
+        <div class="header-cta-buttons">
+          <a href="join.html" class="btn-header-join">入会はこちら</a>
+          <a href="contact.html" class="btn-header-contact">お問い合わせ</a>
+        </div>
+      </nav>
+      <!-- SP用ハンバーガーボタン -->
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="メニューを開く" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SP用ドロワーメニュー -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html">TOP</a></li>
+      <li><a href="about.html">はじめての方へ</a></li>
+      <li><a href="children.html">おかあさんの子へ</a></li>
+      <li><a href="interview.html">信者インタビュー</a></li>
+      <li><a href="qa.html">Q&amp;A</a></li>
+    </ul>
+    <div class="mobile-nav-actions">
+      <a href="join.html" class="btn-header-join" style="text-align:center;">入会はこちら</a>
+      <a href="contact.html" class="btn-header-contact" style="text-align:center;">お問い合わせ</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- メインビジュアル（4種の素材をランダム表示＋中央ロゴ4sフェードイン） -->
+    <section class="top-hero">
+      <div class="top-hero-mv">
+        <div class="top-hero-bg" id="topHeroMv">
+          <img src="images/top01.png" alt="綿の揺籠 メインビジュアル" class="is-active">
+        </div>
+        <img src="images/rogo_white.png" alt="綿の揺籠 ロゴ" class="top-hero-logo">
+      </div>
+      <!-- #D95284 の線の装飾 -->
+      <div class="top-pink-line"></div>
+    </section>
+
+    <!-- キャッチコピー＆各ページボタン -->
+    <section class="top-catch-section">
+      <h1 class="top-catch-title">ぬいぐるみが好きな貴方へ</h1>
+      <div class="top-nav-buttons">
+        <a href="about.html" class="top-nav-btn">はじめての方へ</a>
+        <a href="children.html" class="top-nav-btn">おかあさんの子へ</a>
+        <a href="interview.html" class="top-nav-btn">信者インタビュー</a>
+        <a href="qa.html" class="top-nav-btn">Q&amp;A</a>
+      </div>
+    </section>
+
+    <!-- ギャラリー（#BFCAD9の下地、右から左に流れるアニメーション） -->
+    <section class="top-gallery-section">
+      <div class="top-gallery-track">
+        <!-- 11種類の写真グループ（1組目） -->
+        <div class="top-gallery-group">
+          <div class="gallery-card"><img src="images/top_gallery01.png" alt="ギャラリー写真 1"></div>
+          <div class="gallery-card"><img src="images/top_gallery02.png" alt="ギャラリー写真 2"></div>
+          <div class="gallery-card"><img src="images/top_gallery03.png" alt="ギャラリー写真 3"></div>
+          <div class="gallery-card"><img src="images/top_gallery04.png" alt="ギャラリー写真 4"></div>
+          <div class="gallery-card"><img src="images/top_gallery05.PNG" alt="ギャラリー写真 5"></div>
+          <div class="gallery-card"><img src="images/top_gallery06.png" alt="ギャラリー写真 6"></div>
+          <div class="gallery-card"><img src="images/top_gallery07.png" alt="ギャラリー写真 7"></div>
+          <div class="gallery-card"><img src="images/top_gallery08.png" alt="ギャラリー写真 8"></div>
+          <div class="gallery-card"><img src="images/top_gallery09.png" alt="ギャラリー写真 9"></div>
+          <div class="gallery-card"><img src="images/top_gallery10.png" alt="ギャラリー写真 10"></div>
+          <div class="gallery-card"><img src="images/top_gallery11.png" alt="ギャラリー写真 11"></div>
+        </div>
+        <!-- ループ用（2組目） -->
+        <div class="top-gallery-group">
+          <div class="gallery-card"><img src="images/top_gallery01.png" alt="ギャラリー写真 1"></div>
+          <div class="gallery-card"><img src="images/top_gallery02.png" alt="ギャラリー写真 2"></div>
+          <div class="gallery-card"><img src="images/top_gallery03.png" alt="ギャラリー写真 3"></div>
+          <div class="gallery-card"><img src="images/top_gallery04.png" alt="ギャラリー写真 4"></div>
+          <div class="gallery-card"><img src="images/top_gallery05.PNG" alt="ギャラリー写真 5"></div>
+          <div class="gallery-card"><img src="images/top_gallery06.png" alt="ギャラリー写真 6"></div>
+          <div class="gallery-card"><img src="images/top_gallery07.png" alt="ギャラリー写真 7"></div>
+          <div class="gallery-card"><img src="images/top_gallery08.png" alt="ギャラリー写真 8"></div>
+          <div class="gallery-card"><img src="images/top_gallery09.png" alt="ギャラリー写真 9"></div>
+          <div class="gallery-card"><img src="images/top_gallery10.png" alt="ギャラリー写真 10"></div>
+          <div class="gallery-card"><img src="images/top_gallery11.png" alt="ギャラリー写真 11"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2分割CTAボタン（入会はこちら / お問い合わせはこちら） -->
+    <section class="top-cta-section">
+      <a href="join.html" class="top-cta-item top-cta-join">
+        入会はこちら
+      </a>
+      <a href="contact.html" class="top-cta-item top-cta-contact">
+        お問い合わせはこちら
+      </a>
+    </section>
+  </main>
+
+  <!-- 共通フッター -->
+  <footer class="site-footer">
+    <p>本サイトはフィクション作品です。実在の人物・団体とは関係ありません。</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

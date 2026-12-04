@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>入会フォーム | 綿の揺籠</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 固定ヘッダー -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="header-logo">
+        <a href="index.html" title="綿の揺籠 トップ">
+          <img src="images/logo.svg" alt="綿の揺籠 ロゴ">
+        </a>
+      </div>
+      <nav class="header-nav">
+        <ul class="header-nav-list">
+          <li><a href="index.html">TOP</a></li>
+          <li><a href="about.html">はじめての方へ</a></li>
+          <li><a href="children.html">おかあさんの子へ</a></li>
+          <li><a href="interview.html">信者インタビュー</a></li>
+          <li><a href="qa.html">Q&amp;A</a></li>
+        </ul>
+        <div class="header-cta-buttons">
+          <a href="join.html" class="btn-header-join">入会はこちら</a>
+          <a href="contact.html" class="btn-header-contact">お問い合わせ</a>
+        </div>
+      </nav>
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="メニューを開く" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html">TOP</a></li>
+      <li><a href="about.html">はじめての方へ</a></li>
+      <li><a href="children.html">おかあさんの子へ</a></li>
+      <li><a href="interview.html">信者インタビュー</a></li>
+      <li><a href="qa.html">Q&amp;A</a></li>
+    </ul>
+    <div class="mobile-nav-actions">
+      <a href="join.html" class="btn-header-join" style="text-align:center;">入会はこちら</a>
+      <a href="contact.html" class="btn-header-contact" style="text-align:center;">お問い合わせ</a>
+    </div>
+  </div>
+
+  <main class="form-page" id="join">
+    <!-- 入会入力セクション（入会01.png） -->
+    <section id="joinInputSection">
+      <div class="form-header-area">
+        <h1 class="form-main-title">綿の揺籠へようこそ</h1>
+        <p class="form-sub-title">このフォームより会員登録申請をお願いします。</p>
+      </div>
+
+      <div class="form-container">
+        <form id="joinForm">
+          <!-- 1. お名前 -->
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-required">必須</span>
+              <label class="form-label-text">お名前</label>
+            </div>
+            <div class="form-col-2">
+              <div>
+                <div class="form-input-sublabel">姓</div>
+                <input type="text" class="form-input-text" required placeholder="例）山田">
+              </div>
+              <div>
+                <div class="form-input-sublabel">名</div>
+                <input type="text" class="form-input-text" required placeholder="例）花子">
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. お名前（フリガナ） -->
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-required">必須</span>
+              <label class="form-label-text">お名前（フリガナ）</label>
+            </div>
+            <div class="form-col-2">
+              <div>
+                <div class="form-input-sublabel">セイ</div>
+                <input type="text" class="form-input-text" required placeholder="例）ヤマダ">
+              </div>
+              <div>
+                <div class="form-input-sublabel">メイ</div>
+                <input type="text" class="form-input-text" required placeholder="例）ハナコ">
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. 性別 -->
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-required">必須</span>
+              <label class="form-label-text">性別</label>
+            </div>
+            <div class="form-radio-grid">
+              <label class="radio-card">
+                <input type="radio" name="gender" value="男性" required> 男性
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="gender" value="女性"> 女性
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="gender" value="その他"> その他
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="gender" value="無回答"> 無回答
+              </label>
+            </div>
+          </div>
+
+          <!-- 4. 生年月日 -->
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-required">必須</span>
+              <label class="form-label-text">生年月日</label>
+            </div>
+            <div class="form-birthday-row">
+              <input type="number" class="input-year" placeholder="1995" min="1900" max="2026" required>
+              <span>年</span>
+              <input type="number" class="input-month" placeholder="5" min="1" max="12" required>
+              <span>月</span>
+              <input type="number" class="input-day" placeholder="20" min="1" max="31" required>
+              <span>日</span>
+            </div>
+          </div>
+
+          <!-- 5. 電話番号 -->
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-required">必須</span>
+              <label class="form-label-text">電話番号</label>
+            </div>
+            <input type="tel" class="form-input-text" placeholder="例）09012345678" required>
+          </div>
+
+          <!-- 6. メールアドレス -->
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-required">必須</span>
+              <label class="form-label-text">メールアドレス</label>
+            </div>
+            <input type="email" class="form-input-text" placeholder="例）info@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <div class="form-input-sublabel" style="font-size:0.92rem; margin-bottom:8px;">確認のため再度ご入力ください</div>
+            <input type="email" class="form-input-text" placeholder="例）info@example.com" required>
+          </div>
+
+          <!-- 7. 住所 -->
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-required">必須</span>
+              <label class="form-label-text">住所</label>
+            </div>
+            
+            <div class="form-col-2" style="margin-bottom: 12px;">
+              <div>
+                <div class="form-input-sublabel">郵便番号</div>
+                <input type="text" class="form-input-text" placeholder="例）123-4567" required>
+              </div>
+              <div>
+                <div class="form-input-sublabel">都道府県</div>
+                <input type="text" class="form-input-text" placeholder="例）東京都" required>
+              </div>
+            </div>
+
+            <div style="margin-bottom: 12px;">
+              <div class="form-input-sublabel">市区町村</div>
+              <input type="text" class="form-input-text" placeholder="例）新宿区西新宿" required>
+            </div>
+
+            <div style="margin-bottom: 12px;">
+              <div class="form-input-sublabel">番地</div>
+              <input type="text" class="form-input-text" placeholder="例）1-1-1" required>
+            </div>
+
+            <div>
+              <div class="form-input-sublabel">建物名・部屋番号</div>
+              <input type="text" class="form-input-text" placeholder="例）揺籠ビル 301号室">
+            </div>
+          </div>
+
+          <!-- 8. その他ご要望 -->
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-optional">任意</span>
+              <label class="form-label-text">その他ご要望</label>
+            </div>
+            <textarea class="form-textarea" placeholder="ご質問やご要望があれば自由にご記入ください。"></textarea>
+          </div>
+
+          <!-- 9. 個人情報同意 -->
+          <div class="form-agree-row">
+            <span class="badge-required">必須</span>
+            <input type="checkbox" id="agreeJoin" required>
+            <label for="agreeJoin">「<a href="#">個人情報保護方針</a>」について同意します。</label>
+          </div>
+
+          <!-- 送信ボタン -->
+          <div class="form-submit-wrapper">
+            <button type="submit" class="btn-form-submit">送信</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 入会完了セクション（入会02.png） -->
+    <section id="joinCompleteSection" style="display: none;">
+      <div class="form-header-area">
+        <h1 class="form-main-title">綿の揺籠へようこそ</h1>
+        <p class="form-sub-title">このフォームより会員登録申請をお願いします。</p>
+      </div>
+
+      <div class="complete-card">
+        <h2 class="complete-msg-title">送信が完了しました。</h2>
+        <p class="complete-msg-desc">後ほど登録完了メールを送信しますので、今しばらくお待ちください。</p>
+        <a href="index.html" class="btn-top-return">TOP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>本サイトはフィクション作品です。実在の人物・団体とは関係ありません。</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

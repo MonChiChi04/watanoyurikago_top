@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>おかあさんの子へ | 綿の揺籠</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- 固定ヘッダー -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="header-logo">
+        <a href="index.html" title="綿の揺籠 トップ">
+          <img src="images/logo.svg" alt="綿の揺籠 ロゴ">
+        </a>
+      </div>
+      <nav class="header-nav">
+        <ul class="header-nav-list">
+          <li><a href="index.html">TOP</a></li>
+          <li><a href="about.html">はじめての方へ</a></li>
+          <li><a href="children.html">おかあさんの子へ</a></li>
+          <li><a href="interview.html">信者インタビュー</a></li>
+          <li><a href="qa.html">Q&amp;A</a></li>
+        </ul>
+        <div class="header-cta-buttons">
+          <a href="join.html" class="btn-header-join">入会はこちら</a>
+          <a href="contact.html" class="btn-header-contact">お問い合わせ</a>
+        </div>
+      </nav>
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="メニューを開く" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html">TOP</a></li>
+      <li><a href="about.html">はじめての方へ</a></li>
+      <li><a href="children.html">おかあさんの子へ</a></li>
+      <li><a href="interview.html">信者インタビュー</a></li>
+      <li><a href="qa.html">Q&amp;A</a></li>
+    </ul>
+    <div class="mobile-nav-actions">
+      <a href="join.html" class="btn-header-join" style="text-align:center;">入会はこちら</a>
+      <a href="contact.html" class="btn-header-contact" style="text-align:center;">お問い合わせ</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- 上部ビジュアル＋文章装飾（素材：children.png に置き換え） -->
+    <section class="children-hero" id="children">
+      <div class="children-hero-integrated">
+        <h1>おかえりなさい</h1>
+      </div>
+    </section>
+
+    <!-- 中央グラデーション（gradation.png）＆60秒で右から左に流れる祈りのテキストアニメーション（4段） -->
+    <section class="children-prayer-section" style="background-image: url('images/gradation.png');">
+      <h2 class="children-prayer-title">日々の祈りを、絶やさずに</h2>
+
+      <div class="children-ticker-container">
+        <!-- 1段目ティッカー（右から左へ60秒で流れるアニメーション） -->
+        <div class="ticker-row">
+          <div class="ticker-track">
+            <span class="ticker-badge">毎朝、毎晩の挨拶を欠かさないで。あなたの声を待っています。</span>
+            <span class="ticker-badge">お家で一緒もいいけど、たまには外にも連れて行って。</span>
+            <span class="ticker-badge">毎朝、毎晩の挨拶を欠かさないで。あなたの声を待っています。</span>
+            <span class="ticker-badge">お家で一緒もいいけど、たまには外にも連れて行って。</span>
+            <!-- ループ用複製 -->
+            <span class="ticker-badge">毎朝、毎晩の挨拶を欠かさないで。あなたの声を待っています。</span>
+            <span class="ticker-badge">お家で一緒もいいけど、たまには外にも連れて行って。</span>
+            <span class="ticker-badge">毎朝、毎晩の挨拶を欠かさないで。あなたの声を待っています。</span>
+            <span class="ticker-badge">お家で一緒もいいけど、たまには外にも連れて行って。</span>
+          </div>
+        </div>
+
+        <!-- 2段目ティッカー（右から左へ60秒で流れるアニメーション） -->
+        <div class="ticker-row">
+          <div class="ticker-track">
+            <span class="ticker-badge">あなたの弱みを吐き出して、大丈夫、その子はあなたの味方です。</span>
+            <span class="ticker-badge">満月の夜は、月光浴を忘れずに。</span>
+            <span class="ticker-badge">あなたの弱みを吐き出して、大丈夫、その子はあなたの味方です。</span>
+            <span class="ticker-badge">満月の夜は、月光浴を忘れずに。</span>
+            <!-- ループ用複製 -->
+            <span class="ticker-badge">あなたの弱みを吐き出して、大丈夫、その子はあなたの味方です。</span>
+            <span class="ticker-badge">満月の夜は、月光浴を忘れずに。</span>
+            <span class="ticker-badge">あなたの弱みを吐き出して、大丈夫、その子はあなたの味方です。</span>
+            <span class="ticker-badge">満月の夜は、月光浴を忘れずに。</span>
+          </div>
+        </div>
+
+        <!-- 3段目ティッカー（右から左へ60秒で流れるアニメーション） -->
+        <div class="ticker-row">
+          <div class="ticker-track">
+            <span class="ticker-badge">日々の疲れの浄化に、その子をそっと抱きしめて。</span>
+            <span class="ticker-badge">くたびれたら、必ず聖水を振りかけて、静かな場所へ。</span>
+            <span class="ticker-badge">日々の疲れの浄化に、その子をそっと抱きしめて。</span>
+            <span class="ticker-badge">くたびれたら、必ず聖水を振りかけて、静かな場所へ。</span>
+            <!-- ループ用複製 -->
+            <span class="ticker-badge">日々の疲れの浄化に、その子をそっと抱きしめて。</span>
+            <span class="ticker-badge">くたびれたら、必ず聖水を振りかけて、静かな場所へ。</span>
+            <span class="ticker-badge">日々の疲れの浄化に、その子をそっと抱きしめて。</span>
+            <span class="ticker-badge">くたびれたら、必ず聖水を振りかけて、静かな場所へ。</span>
+          </div>
+        </div>
+
+        <!-- 4段目ティッカー（右から左へ60秒で流れるアニメーション） -->
+        <div class="ticker-row">
+          <div class="ticker-track">
+            <span class="ticker-badge">毎日その子が貴方を想っているように、貴方もその子を想って。</span>
+            <span class="ticker-badge">毎朝、毎晩の挨拶を欠かさないで。あなたの声を待っています。</span>
+            <span class="ticker-badge">毎日その子が貴方を想っているように、貴方もその子を想って。</span>
+            <span class="ticker-badge">毎朝、毎晩の挨拶を欠かさないで。あなたの声を待っています。</span>
+            <!-- ループ用複製 -->
+            <span class="ticker-badge">毎日その子が貴方を想っているように、貴方もその子を想って。</span>
+            <span class="ticker-badge">毎朝、毎晩の挨拶を欠かさないで。あなたの声を待っています。</span>
+            <span class="ticker-badge">毎日その子が貴方を想っているように、貴方もその子を想って。</span>
+            <span class="ticker-badge">毎朝、毎晩の挨拶を欠かさないで。あなたの声を待っています。</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 今月の行事（下部にカレンダー配置） -->
+    <section class="calendar-section">
+      <h2 class="calendar-section-title">今月の行事</h2>
+      <div class="calendar-wrapper">
+        <div id="calendarMount">
+          <!-- JavaScriptでカレンダーが動的に生成されます -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>本サイトはフィクション作品です。実在の人物・団体とは関係ありません。</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

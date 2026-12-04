@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | 綿の揺籠</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 固定ヘッダー -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="header-logo">
+        <a href="index.html" title="綿の揺籠 トップ">
+          <img src="images/logo.svg" alt="綿の揺籠 ロゴ">
+        </a>
+      </div>
+      <nav class="header-nav">
+        <ul class="header-nav-list">
+          <li><a href="index.html">TOP</a></li>
+          <li><a href="about.html">はじめての方へ</a></li>
+          <li><a href="children.html">おかあさんの子へ</a></li>
+          <li><a href="interview.html">信者インタビュー</a></li>
+          <li><a href="qa.html">Q&amp;A</a></li>
+        </ul>
+        <div class="header-cta-buttons">
+          <a href="join.html" class="btn-header-join">入会はこちら</a>
+          <a href="contact.html" class="btn-header-contact">お問い合わせ</a>
+        </div>
+      </nav>
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="メニューを開く" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html">TOP</a></li>
+      <li><a href="about.html">はじめての方へ</a></li>
+      <li><a href="children.html">おかあさんの子へ</a></li>
+      <li><a href="interview.html">信者インタビュー</a></li>
+      <li><a href="qa.html">Q&amp;A</a></li>
+    </ul>
+    <div class="mobile-nav-actions">
+      <a href="join.html" class="btn-header-join" style="text-align:center;">入会はこちら</a>
+      <a href="contact.html" class="btn-header-contact" style="text-align:center;">お問い合わせ</a>
+    </div>
+  </div>
+
+  <main class="form-page">
+    <!-- ステップ1: お問い合わせ入力（問い合わせ01.png） -->
+    <section id="contactStep1">
+      <div class="form-header-area" style="text-align: left;">
+        <p style="margin-bottom: 16px; font-size: 0.95rem; line-height: 1.9;">
+          綿の揺籠にご関心をお持ちいただき、ありがとうございます。<br>
+          当団体についてのご相談、資料請求など各種に関して下記の窓口よりお問い合わせください。
+        </p>
+        <p style="font-size: 0.95rem; line-height: 1.9; color: var(--color-purple-deep); font-weight: 500;">
+          お電話の方・お急ぎの場合は <strong>01-2525-4444</strong> までお気軽にご連絡ください。
+        </p>
+      </div>
+
+      <div class="form-container">
+        <form id="contactForm">
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-required">必須</span>
+              <label class="form-label-text">お名前</label>
+            </div>
+            <input type="text" id="contactName" class="form-input-text" placeholder="例）山田太郎" required>
+          </div>
+
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-required">必須</span>
+              <label class="form-label-text">メールアドレス</label>
+            </div>
+            <input type="email" id="contactEmail" class="form-input-text" placeholder="例）info@xxxxx.co.jp" required>
+          </div>
+
+          <div class="form-group">
+            <div class="form-label-row">
+              <span class="badge-required">必須</span>
+              <label class="form-label-text">お問い合わせ内容</label>
+            </div>
+            <textarea id="contactContent" class="form-textarea" placeholder="ご相談内容や資料請求のご希望などをご入力ください。" required></textarea>
+          </div>
+
+          <div class="form-agree-row">
+            <span class="badge-required">必須</span>
+            <input type="checkbox" id="contactAgree" required>
+            <label for="contactAgree">「<a href="#">個人情報保護方針</a>」について同意します。</label>
+          </div>
+
+          <div class="form-submit-wrapper">
+            <button type="submit" class="btn-form-submit">確認画面へ</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ステップ2: お問い合わせ確認画面（問い合わせ02.png） -->
+    <section id="contactStep2" style="display: none;">
+      <div class="form-header-area">
+        <h1 class="form-main-title" style="font-size: 1.35rem;">入力内容をご確認の上、送信してください。</h1>
+      </div>
+
+      <div class="form-container">
+        <table class="confirm-table">
+          <tr>
+            <th>お名前</th>
+            <td id="confirmName">山田太郎</td>
+          </tr>
+          <tr>
+            <th>メールアドレス</th>
+            <td id="confirmEmail">info@xxxxx.co.jp</td>
+          </tr>
+          <tr>
+            <th>お問い合わせ内容</th>
+            <td id="confirmContent">ダミーテキスト</td>
+          </tr>
+          <tr>
+            <th>個人情報保護方針</th>
+            <td>同意する</td>
+          </tr>
+        </table>
+
+        <div class="form-submit-wrapper" style="display: flex; justify-content: center; gap: 20px;">
+          <button type="button" id="btnBackToInput" class="btn-form-submit" style="background:#eee; border-color:#ccc;">修正する</button>
+          <button type="button" id="btnSendContact" class="btn-form-submit">送信</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ステップ3: お問い合わせ完了画面（問い合わせ03.png） -->
+    <section id="contactStep3" style="display: none;">
+      <div class="complete-card">
+        <h2 class="complete-msg-title">お問い合わせいただき誠にありがとうございました。</h2>
+        <p class="complete-msg-desc">通常3営業日以内に担当者よりご連絡いたします。</p>
+        <a href="index.html" class="btn-top-return">TOP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>本サイトはフィクション作品です。実在の人物・団体とは関係ありません。</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
