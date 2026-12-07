@@ -483,34 +483,34 @@ img {
 /* TOP 下部 2分割CTA */
 .top-cta-section {
   display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
   width: 100%;
+  padding: 60px 20px;
 }
 
 .top-cta-item {
-  flex: 1;
-  padding: 90px 20px;
-  text-align: center;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.35rem;
-  letter-spacing: 0.12em;
-  font-weight: 500;
-  transition: opacity 0.3s ease;
+  transition: filter 0.25s ease, transform 0.2s ease;
+}
+
+.top-cta-item img {
+  height: 300px;
+  width: auto;
+  display: block;
 }
 
 .top-cta-item:hover {
-  opacity: 0.92;
+  filter: brightness(0.82) saturate(1.15);
+  transform: translateY(4px);
 }
 
-.top-cta-join {
-  background-color: var(--color-purple-deep);
-  color: var(--color-white);
-}
-
-.top-cta-contact {
-  background-color: var(--color-cream);
-  color: var(--color-text-main);
+.top-cta-item:active {
+  filter: brightness(0.76) saturate(1.2);
+  transform: translateY(6px);
 }
 
 /* ===================================================
@@ -1596,12 +1596,8 @@ img {
   }
 
   .top-cta-section {
-    flex-direction: column;
-  }
-
-  .top-cta-item {
-    padding: 50px 20px;
-    font-size: 1.15rem;
+    gap: 40px;
+    padding: 40px 16px;
   }
 
   .about-hero,
