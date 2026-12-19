@@ -37,6 +37,7 @@
 html {
   font-size: 16px;
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -46,10 +47,34 @@ body {
   line-height: 1.8;
   -webkit-font-smoothing: antialiased;
   padding-top: var(--header-height);
-  overflow-x: hidden;
+  overflow-x: clip;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  word-break: auto-phrase;
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3,
+.top-catch-title,
+.interview-quote-title,
+.interview-lead-banner p,
+.qa-q-text,
+.flow-notice,
+.complete-msg-title,
+.form-main-title,
+.form-sub-title,
+.calendar-section-title,
+.site-footer p {
+  text-wrap: balance;
+  word-break: auto-phrase;
+  overflow-wrap: anywhere;
+}
+
+.sp-br {
+  display: none;
 }
 
 main {
@@ -92,6 +117,11 @@ img {
   justify-content: space-between;
 }
 
+.header-logo {
+  min-width: 0;
+  max-width: calc(100% - 48px);
+}
+
 .header-logo a {
   display: flex;
   align-items: center;
@@ -101,6 +131,8 @@ img {
 .header-logo img {
   height: 42px;
   width: auto;
+  max-width: 100%;
+  object-fit: contain;
 }
 
 .header-nav {
@@ -352,12 +384,15 @@ img {
 }
 
 .top-hero-logo {
-  position: relative;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   z-index: 2;
-  width: 600px;
-  height: 600px;
-  max-width: 75%;
-  max-height: 85%;
+  height: 80%;
+  width: auto;
+  max-width: min(600px, 75%);
+  max-height: 600px;
   object-fit: contain;
   pointer-events: none;
   opacity: 0;
@@ -609,8 +644,8 @@ img {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 320px;
-  height: 320px;
+  width: min(320px, 85vw);
+  height: min(320px, 85vw);
   border-radius: 50%;
   background-color: var(--color-cream);
   z-index: 0;
@@ -784,7 +819,8 @@ img {
 }
 
 .flow-step-box {
-  width: 240px;
+  width: 100%;
+  max-width: 240px;
   padding: 16px 20px;
   border-radius: 8px;
   font-size: 1rem;
@@ -1560,20 +1596,44 @@ img {
     --header-height: 60px;
   }
 
+  .sp-br {
+    display: inline;
+  }
+
+  .header-container {
+    padding: 0 16px;
+  }
+
   .header-nav {
     display: none;
   }
 
   .hamburger-btn {
     display: flex;
+    flex-shrink: 0;
   }
 
   .header-logo img {
-    height: 34px;
+    height: 32px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+  }
+
+  .site-footer {
+    padding: 18px 16px;
+    font-size: 0.78rem;
+    line-height: 1.7;
   }
 
   .top-hero-mv {
     font-size: 1.2rem;
+  }
+
+  .top-hero-logo {
+    height: 78%;
+    width: auto;
+    max-width: 70%;
   }
 
   .top-catch-section {
@@ -1600,14 +1660,15 @@ img {
     padding: 40px 16px;
   }
 
-  .about-hero,
-  .children-hero {
-    min-height: 320px;
-    padding: 30px 12px 20px;
+  /* はじめての方へ */
+  .about-hero {
+    min-height: 300px;
+    padding: 36px 16px 24px;
   }
 
   .about-hero-integrated,
   .join-hero-integrated {
+    width: 100%;
     max-width: 350px;
   }
 
@@ -1633,44 +1694,10 @@ img {
     line-height: 1.45;
   }
 
-  .children-hero-integrated {
-    max-width: 340px;
-  }
-
-  .children-hero-integrated h1,
-  .children-hero-integrated .children-title-anim {
-    font-size: 1.4rem;
-  }
-
-  /* はじめての方へ */
-  .about-hero {
-    min-height: 420px;
-    padding: 60px 16px 40px;
-  }
-
-  .about-main-circle-wrapper {
-    width: 320px;
-    height: 320px;
-    padding: 24px;
-  }
-
-  .about-circle-content h1 {
-    font-size: 1.2rem;
-  }
-
-  .about-circle-subtitle {
-    font-size: 0.9rem;
-    margin-bottom: 12px;
-  }
-
-  .about-circle-text {
-    font-size: 0.72rem;
-    line-height: 1.65;
-  }
-
   .about-sections {
     gap: 50px;
     margin: 40px auto 60px;
+    padding: 0 16px;
   }
 
   .about-item,
@@ -1684,30 +1711,40 @@ img {
     direction: ltr;
   }
 
+  .about-item-text {
+    padding: 32px 16px;
+  }
+
+  .about-item-desc {
+    text-align: left;
+  }
+
   .doctrine-content-wrapper {
     padding-top: 50px;
   }
 
   .doctrine-vertical-container {
     flex-direction: row-reverse;
-    gap: 16px;
-    padding: 0 8px;
+    gap: 12px;
+    padding: 0 12px;
     margin-bottom: 30px;
+    max-width: 100%;
+    overflow-x: hidden;
   }
 
   .doctrine-col {
-    height: 560px;
+    height: 540px;
   }
 
   .doctrine-col-title {
-    font-size: 0.9rem;
-    margin-left: 8px;
+    font-size: 0.85rem;
+    margin-left: 6px;
     white-space: nowrap;
   }
 
   .doctrine-col-body {
-    font-size: 0.72rem;
-    line-height: 2.1;
+    font-size: 0.68rem;
+    line-height: 2;
     white-space: nowrap;
   }
 
@@ -1721,19 +1758,24 @@ img {
     opacity: 0.4;
   }
 
+  .flow-section {
+    padding: 60px 16px;
+  }
+
   /* おかあさんの子へ */
   .children-hero {
-    min-height: 380px;
-    padding: 60px 16px 40px;
+    min-height: 300px;
+    padding: 36px 16px 24px;
   }
 
-  .children-main-ring-wrapper {
-    width: 300px;
-    height: 300px;
+  .children-hero-integrated {
+    width: 100%;
+    max-width: 340px;
   }
 
-  .children-main-ring-wrapper h1 {
-    font-size: 1.45rem;
+  .children-hero-integrated h1,
+  .children-hero-integrated .children-title-anim {
+    font-size: 1.4rem;
   }
 
   .children-prayer-section {
@@ -1743,6 +1785,11 @@ img {
   .children-prayer-title {
     font-size: 1.2rem;
     margin-bottom: 40px;
+    padding: 0 16px;
+  }
+
+  .calendar-section {
+    padding: 60px 16px 80px;
   }
 
   .calendar-wrapper {
@@ -1750,9 +1797,26 @@ img {
   }
 
   /* インタビュー */
+  .interview-page {
+    padding: 50px 16px 80px;
+  }
+
+  .interview-header-title {
+    font-size: 1.35rem;
+    margin-bottom: 30px;
+  }
+
   .interview-top-visual {
     height: 220px;
     font-size: 0.95rem;
+  }
+
+  .interview-lead-banner {
+    margin-left: -16px;
+    margin-right: -16px;
+    padding: 16px;
+    font-size: 0.95rem;
+    margin-bottom: 50px;
   }
 
   .interview-card,
@@ -1766,7 +1830,24 @@ img {
     direction: ltr;
   }
 
+  .interview-quote-title {
+    font-size: 1.15rem;
+  }
+
+  .interview-body-text {
+    text-align: left;
+  }
+
   /* Q&A */
+  .qa-page {
+    padding: 50px 16px 80px;
+  }
+
+  .qa-page-title {
+    font-size: 1.35rem;
+    margin-bottom: 40px;
+  }
+
   .qa-container {
     padding: 30px 16px;
   }
@@ -1780,6 +1861,10 @@ img {
   }
 
   /* フォーム */
+  .form-page {
+    padding: 50px 16px 80px;
+  }
+
   .form-col-2,
   .form-radio-grid {
     grid-template-columns: 1fr;
